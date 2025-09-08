@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bribel Holdings - Customer Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">BRIBEL HOLDINGS🫘</div>
+            <div class="tagline">Pure Water & Quality Grains - Nourishing Lives</div>
+        </header>
+        
+        <div class="businesses">
+            <div class="business water" onclick="selectBusiness('water')">
+                <div class="business-icon">💧</div>
+                <h3>Purified Drinking Water</h3>
+                <p>Premium quality purified water for your health</p>
+            </div>
+            
+            <div class="business cereal" onclick="selectBusiness('cereal')">
+                <div class="business-icon">🥣</div>
+                <h3>Cereals</h3>
+                <p>Nutritious and delicious cereal products</p>
+            </div>
+            
+            <div class="business grains" onclick="selectBusiness('grains')">
+                <div class="business-icon">🌾</div>
+                <h3>Grains Milling</h3>
+                <p>Finest quality grains for your kitchen</p>
+            </div>
+        </div>
+        
+        <div class="interaction-area">
+            <div id="question" class="question">Welcome to Bribel Holdings! Please select a business to get started.</div>
+            
+            <div class="options">
+                <button id="yesBtn" class="btn yes" onclick="handleResponse(true)" disabled>Yes</button>
+                <button id="noBtn" class="btn no" onclick="handleResponse(false)" disabled>No</button>
+            </div>
+            
+            <div id="result" class="result">
+                Your interaction results will appear here...
+            </div>
+              <div class="calculator">
+                <h3>Order Calculator</h3>
+                <div>
+                    <label for="quantity">Quantity:</label>
+                    <input type="number" id="quantity" min="1" value="1">
+                    <button class="btn action" onclick="calculateOrder()">Calculate Total</button>
+                </div>
+                <div id="calculationResult" style="margin-top: 15px;"></div>
+            </div>
+            
+            <!-- Customer Information Toggle -->
+            <div style="margin-top: 20px;">
+                <button class="btn action" onclick="toggleCustomerInfo()">Toggle Customer Information Form</button>
+                <div id="customerInfoForm" style="display: none; margin-top: 15px; padding: 15px; background: #f8f9fa; border-radius: 8px;">
+                    <h3>Customer Information</h3>
+                    <div style="margin-bottom: 10px;">
+                        <label for="customerName">Name:</label>
+                        <input type="text" id="customerName" style="width: 200px;">
+                    </div>
+                    <div style="margin-bottom: 10px;">
+                        <label for="customerEmail">Email:</label>
+                        <input type="email" id="customerEmail" style="width: 200px;">
+                    </div>
+                    <button class="btn action" onclick="saveCustomerInfo()">Save Information</button>
+                </div>
+            </div>
+            <!--<div class="ball">ball</div>-->
+            <hr>
+            <div class="console">
+                <div class="console-title">
+                    <span>SYSTEM CONSOLE🤹🏾‍♀️</span>
+                    <span>Bribel Holdings v1.0</span>
+                </div>
+                <div id="consoleOutput">Initializing customer interaction system...\nSystem ready.</div>
+            </div>
+        </div>
+        
+        <footer>
+          <p>&copy;2025 Bribel Holdings. All rights reserved. | Purified Water | Cereal Milling | Grain Processing</p>
+        <p>Contact us:0713 567 4556 
+   </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
